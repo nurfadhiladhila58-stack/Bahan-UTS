@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+   <h1>Form untuk pendaftaran Lomba Desain Web ITPLN 2025</h1> 
+   <form action="">
+   <fieldset>
+        <label for="nama">Nama Lengkap Ketua</label><br>
+        <input autofocus required type="text" name="nama" id="nama" placeholder="silahkan masukkan nama Anda">
+    </fieldset>
+    <fieldset>
+        <label for="email">Email Ketua Tim</label><br>
+        <input required type="email" name="email" id="email" placeholder="silahkan masukkan email Anda">
+    </fieldset>
+    <fieldset>
+        <label for="nim">NIM</label><br>
+        <input required type="text" name="nim" id="nim" placeholder="Silahkan masukkan NIM Anda" pattern="[0-9]{9}" tittle="Masukkan NIM 19 Digit">
+    </fieldset>
+    <fieldset>
+        <label for="nomor">Nomor Telepon (WhatsApp)</label><br>
+        <input required type="text" name="nomor" id="nomor" placeholder="Silahkan masukkan nomor Anda" pattern="[0-9]{12}" tittle="Masukkan NIM 12 Digit">
+    </fieldset>
+    <fieldset>
+        <label for="tl">Tanggal Lahir Ketua Tim</label><br>
+        <input type="date" name="tl" id="tl" placeholder="silahkan masukkan tanggal lahir Anda">
+    </fieldset>
+    <fieldset>
+        <label for="jml">Jumlah Anggota Tim</label><br>
+        <input type="number" name="jml" id="jml" placeholder="silahkan masukkan jumlah anggota tim">
+    </fieldset>
+    <fieldset>
+        <label for="kategori">Kategori Lomba</label><br>
+        <input required type="radio" name="kategori" id="UI & UX" value="UI & UX"><label for="UI & UX">UI & UX</label><br>
+        <input required type="radio" name="kategori" id="Web Development" value="Web Development"><label for="Web Development">Web Development</label>
+    </fieldset>
+    <fieldset>
+        <label for="persetujuan">Persetujuan Syarat & Ketentuan</label>
+        <input required type="checkbox" name="persetujuan" id="persetujuan" placeholder="silahkan masukkan persetujuan">
+    </fieldset>
+    <fieldset>
+        <label for="nama">Alasan</label><br>
+        <input autofocus required type="text" name="nama" id="nama" placeholder="silahkan masukkan nama Anda">
+    </fieldset> 
+    <button type="submit" value="Login">SUBMIT</button>
+</form>
+</body>
+</html>

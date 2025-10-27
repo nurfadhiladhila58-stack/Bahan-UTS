@@ -1,0 +1,9 @@
+body {
+    background-color:lightpink;
+}
+
+@media screen and (orientation: portrait) {
+    body {
+        background-color: beige;
+    }
+}

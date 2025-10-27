@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+   <h1>Form untuk pendaftaran</h1> 
+   <form action="">
+    <fieldset>
+        <label for="nik">NIK</label><br>
+        <input autofocus required type="text" name="nik" id="nik" placeholder="Silahkan masukkan NIK Anda" pattern="[0-9]{16}" tittle="Masukkan NIK 16 Digit">
+    </fieldset>
+    <fieldset>
+        <label for="nama">Nama</label><br>
+        <input required type="text" name="nama" id="nama" placeholder="silahkan masukkan Nama Anda">
+    </fieldset>
+      <fieldset>
+        <label for="tl">Tanggal Lahir</label><br>
+        <input type="date" name="tl" id="tl" placeholder="silahkan masukkan tanggal lahir Anda">
+    </fieldset>
+     <fieldset>
+        <label for="jk">Jenis Kelamin</label><br>
+        <input required type="radio" name="jk" id="pria" value="pria"><label for="pria">laki-laki</label><br>
+        <input required type="radio" name="jk" id="wanita" value="wanita"><label for="wanita">perempuan</label>
+    </fieldset>
+    <fieldset>
+        <label for="alamat">Alamat</label><br>
+        <textarea name="alamat" id="alamat" cols="30" rows="5" placeholder="silahkan masukkan alamat Anda"></textarea>
+    </fieldset>
+    <fieldset>
+        <label for="email">Email</label><br>
+        <input required type="email" name="email" id="email" placeholder="silahkan masukkan email Anda">
+    </fieldset>
+    <fieldset>
+        <label for="alasan">Alasan Mengikuti</label><br>
+        <textarea name="alasan" id="alasan" cols="30" rows="5" placeholder="silahkan masukkan alasan Anda"></textarea>
+    </fieldset>
+    <button type="submit" value="Login">
+</form>
+</body>
+</html>

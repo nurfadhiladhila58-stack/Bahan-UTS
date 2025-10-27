@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h1>Registrasi Akun</h1>
+    <form action="">
+    <fieldset>
+        <legend>Formulir Registrasi</legend>   <!--judul kecil-->
+            <label for="nama">Masukkan nama:</label>
+            <!--untuk menginput nama-->
+            <input autofocus required type="text" name="nama" id="nama" placeholder="Nurfadillah Aprilia Putri"><br><br>
+            <!--untuk menginput nim-->
+            <label for="nim">Masukkan NIM:</label>
+            <input required type="text" name="nim" id="nim" placeholder="Masukkan NIM Anda" pattern="[0-9]{9}" title="masukkan NIM Anda 9 digit"><br><br>
+            <!--untuk menginput email-->
+            <label for="email">Masukkan email:</label>
+            <input required type="email" name="email" id="email" placeholder="nurfadhiladhila58@gmail.com"><br><br>
+            <!--untuk memilih jenis kelamin-->
+            <label>Jenis Kelamin</label><br>
+            <input required type="radio" name="kategori" id="Laki-laki" value="Laki-Laki"><label for="Laki-Laki">Laki-Laki</label>
+            <input required type="radio" name="kategori" id="Perempuan" value="Perempuan"><label for="Perempuan">Perempuan</label><br><br>
+            <!--untuk memilih agama-->
+            <label for="agama">Agama</label>
+            <select id="agama" name="agama">
+                <option>Islam</option>
+                <option>Kristen</option>
+                <option>Katolik</option>
+                <option>Hindu</option>
+                <option>Buddha</option>
+                <option>Konghucu</option>
+            </select><br><br>
+            <!--untuk menginput pw-->
+            <label for="password">Masukkan password:</label>
+            <input required type="password" name="password" id="password" placeholder="onelia24"><br><br>
+            <!--untuk konfirmasi pw-->
+            <label for="konfirmasi">Konfirmasi password:</label>
+            <input required type="password" name="konfirmasi" id="konfirmasi" placeholder="Konfirmasi password Anda"><br><br>
+            <!--menampilkan tombol daftar-->
+            <button type="submit" value="login">Daftar</button>
+        </fieldset>
+</form>
+</body>
+</html>
